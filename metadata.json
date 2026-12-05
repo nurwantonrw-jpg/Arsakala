@@ -1,0 +1,6 @@
+{
+  "name": "ARSAKALA · SD Negeri Poncol 3",
+  "description": "ARSAKALA (Arsip Administrasi Kelas Lima & Pembelajaran) — Pusat kerja digital Guru/Wali Kelas V SD Negeri Poncol 3 untuk mengelola administrasi tahunan, kurikulum Fase C (8 mapel guru kelas), modul ajar, bahan ajar, LKPD, asesmen, peserta didik, wali kelas, kokurikuler, dan arsip dokumen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
